@@ -2,5 +2,5 @@
 
 Some contents in this wiki include
 * Introductional [[code | C code]] for the projects in C
-* Practical applications of the systems used in the course
+* Practical [[applications | Applications]] of the systems used in the course
 * An FAQ section based on commonly asked questions by students
