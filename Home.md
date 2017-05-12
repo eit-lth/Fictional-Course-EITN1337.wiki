@@ -1,6 +1,6 @@
 ## Welcome to the Fictional-Course-EITN1337 wiki!
 
 Some contents in this wiki include
-* Introductional code for the projects in C
+* Introductional [[code | C code]] for the projects in C
 * Practical applications of the systems used in the course
 * An FAQ section based on commonly asked questions by students
