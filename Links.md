@@ -4,8 +4,8 @@
 * Course Moodle Page: [Moodle](https://moodle.cs.lth.se/)
 * Eclipse IDE: [Eclipse](http://www.eclipse.org/)
 * Netbeans IDE: [Netbeans](https://netbeans.org/)
-* Emacs: (Emacs)[https://www.gnu.org/software/emacs/]
-* Vim (NSFW): (Vim)[http://www.vim.org/]
+* Emacs: [Emacs](https://www.gnu.org/software/emacs/)
+* Vim (NSFW): [Vim](http://www.vim.org/)
 
 ### Java Tutorials
 * Introductory Java Youtube Tutorial: [TheNewBoston](https://www.youtube.com/watch?v=Hl-zzrqQoSE&list=PLFE2CE09D83EE3E28)
