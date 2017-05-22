@@ -2,6 +2,7 @@
 
 ### General useful links
 * Course Moodle Page: [Moodle](https://moodle.cs.lth.se/)
+* Eclipse IDE: [Eclipse](http://www.eclipse.org/)
 
 ### Java Tutorials
 * Introductory Java Youtube Tutorial: [TheNewBoston](https://www.youtube.com/watch?v=Hl-zzrqQoSE&list=PLFE2CE09D83EE3E28)
