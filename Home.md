@@ -5,4 +5,4 @@ In this course you will learn to solve simple problems and task with the aid of 
 
 For a set of useful links see [[Links | Links]]
 
-For a set of frequently asked questions [[FAQ| FAQ]]
+For a set of frequently asked questions see [[FAQ| FAQ]]
