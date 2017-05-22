@@ -1,8 +1,4 @@
-## Welcome to the Fictional-Course-EITN1337 wiki!
+## Welcome to this Introductory Java course wiki!
 
-Some contents in this wiki include
-* Introductional [[code | C code]] for the projects in C
-* Practical [[applications | Applications]] of the systems used in the course
-* An FAQ section based on commonly asked questions by students
-
-For examples in Java see [[Java pages| Java]]
+For a set of useful links see [[Links | Links]]
+For a set of frequently asked questions [[FAQ| FAQ]]
